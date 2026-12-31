@@ -1,3 +1,3 @@
-# Быстрый старт
+# Quick Start
 
-Откройте README и выполните первый шаг.
+Open the README and follow the first step.

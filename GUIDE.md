@@ -1,4 +1,4 @@
-# Инструкция
+# Guide
 
-1. Прочитайте README.
-2. Запустите проект.
+1. Read the README.
+2. Start the project.
