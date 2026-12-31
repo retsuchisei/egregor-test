@@ -1,3 +1,4 @@
-# Guide
+# Инструкция
 
-Start with the README. This line was written on main.
+1. Прочитайте README.
+2. TODO fix: describe the start
