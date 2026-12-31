@@ -1,4 +1,4 @@
 # Инструкция
 
 1. Прочитайте README.
-2. TODO fix: describe the start
+2. Запустите проект.
